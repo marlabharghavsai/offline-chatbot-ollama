@@ -10,3 +10,4 @@
 "Update 9: Formatted output for better UI" 
 "Update 10: Updated Ollama model references" 
 "Update 11: Added system prompt boundaries" 
+"Update 12: Tested context window limits" 
