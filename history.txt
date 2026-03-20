@@ -8,3 +8,4 @@
 "Update 7: Adjusted one-shot temp parameters" 
 "Update 8: Consolidated imports" 
 "Update 9: Formatted output for better UI" 
+"Update 10: Updated Ollama model references" 
