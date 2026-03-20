@@ -3,3 +3,4 @@
 "Update 2: Optimized local LLM loading" 
 "Update 3: Improved error handling in main loop" 
 "Update 4: Added inline comments for clarity" 
+"Update 5: Minor typo fixes in report" 
