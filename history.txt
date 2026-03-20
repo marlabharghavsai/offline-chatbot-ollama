@@ -9,3 +9,4 @@
 "Update 8: Consolidated imports" 
 "Update 9: Formatted output for better UI" 
 "Update 10: Updated Ollama model references" 
+"Update 11: Added system prompt boundaries" 
